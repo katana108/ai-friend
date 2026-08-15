@@ -1,0 +1,18 @@
+[project]
+name = "ai-friend"
+version = "0.1.0"
+description = "Clean Sofi AI friend framework"
+requires-python = ">=3.9"
+dependencies = [
+  "anthropic",
+  "google-api-python-client",
+  "google-auth",
+  "google-auth-httplib2",
+  "google-auth-oauthlib",
+  "python-dotenv",
+  "pyyaml",
+  "streamlit",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

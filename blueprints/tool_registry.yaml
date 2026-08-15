@@ -1,0 +1,33 @@
+first_stack:
+  - name: filesystem_read
+    purpose: Read approved local folders and uploaded documents.
+    access: read-only
+    status: planned
+  - name: web_search
+    purpose: Research public web sources.
+    access: read-only
+    status: planned
+  - name: fetch
+    purpose: Fetch and summarize specific URLs.
+    access: read-only
+    status: planned
+  - name: document_parser
+    purpose: Parse PDFs, Markdown, text, docx, and metadata.
+    access: read-only
+    status: planned
+  - name: calendar_read
+    purpose: Read calendar context for planning and reminders.
+    access: read-only
+    status: planned
+  - name: todo_read
+    purpose: Read task lists without changing them.
+    access: read-only
+    status: planned
+  - name: spaced_repetition
+    purpose: Schedule reviews and track recall progress.
+    access: local-write
+    status: planned
+  - name: personal_librarian
+    purpose: Suggest folders and metadata for future graph indexing.
+    access: local-write
+    status: planned

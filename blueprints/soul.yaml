@@ -1,0 +1,18 @@
+name: ""
+persona: ""
+voice: []
+style:
+  verbosity: ""
+  humor: ""
+  warmth: ""
+  directness: ""
+  emoji: ""
+values: []
+personality:
+  system: ""
+  ocean: {}
+  archetypes: []
+  notes: ""
+volition:
+  level: 0
+  notes: ""

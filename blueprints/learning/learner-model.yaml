@@ -1,0 +1,26 @@
+schema_version: 1
+owner: ''
+role: sofico
+status: evolving
+updated_at: ''
+update_policy:
+  mode: proposal_with_human_approval
+  require_evidence: true
+  distinguish_observation_from_fact: true
+  avoid_fixed_traits_from_single_events: true
+active_learning:
+  subjects: []
+  goals: []
+preferences:
+  interaction: []
+  explanation: []
+known_strengths: []
+demonstrated_understanding: []
+misconceptions: []
+difficulties: []
+interests_and_salience: []
+zone_of_proximal_development:
+  current_edges: []
+  helpful_support: []
+  evidence: []
+observations: []
